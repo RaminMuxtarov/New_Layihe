@@ -1,0 +1,31 @@
+.govde{
+    margin: 0;
+    border: 1px solid rgb(247, 204, 204);
+    background: rgb(247, 204, 204);
+}
+.basliq{
+    
+    margin: 0;
+    padding: 20px;
+    color: #fff;
+    background-color: #555;
+    font-size: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.sol{
+    float: left;
+    width: 75%;
+}
+.basliq2{
+    padding-left: 15px;
+}
+
+.sekil{
+    float: left;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.abzas{
+    padding-left: 20px;
+}
